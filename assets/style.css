@@ -28,6 +28,10 @@ tr.me { background:var(--gg-light) !important; font-weight:600; }
 @keyframes pulse { 0%{opacity:1} 50%{opacity:.25} 100%{opacity:1} }
 
 
+.login-wrap { min-height:100vh; display:flex; align-items:center; justify-content:center; background:#f8f9fa; padding:1rem; }
+.login-card { width:100%; max-width:420px; }
+
+
 .btn-google { background:#fff; color:#3c4043; border:1px solid #dadce0; font-weight:500; }
 .btn-google:hover { background:#f8f9fa; color:#202124; border-color:#c6c9cc; }
 .btn-google .g-mark { display:inline-block; width:20px; height:20px; line-height:20px; border-radius:50%;
